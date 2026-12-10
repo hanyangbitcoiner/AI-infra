@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "b35c3beeb93dc5a1",
+    "type": "split",
+    "children": [
+      {
+        "id": "3c71b08c3fd04a60",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6ff16b865a13467",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "智能体框架学习/Agent Sandbox/如何防止子进程往外跑.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "如何防止子进程往外跑"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cc7822c41bfe78f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "78a3b6050b7b67cf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6efe0b41f2729243",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "a417566ef0b6b7f1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          },
+          {
+            "id": "d8f6b14509eaafdb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "afb7579d5147bcb8",
+    "type": "split",
+    "children": [
+      {
+        "id": "a2416fff154ca0cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3127dce5005e91eb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "欢迎.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "欢迎 的反向链接列表"
+            }
+          },
+          {
+            "id": "d95c8eaeb6e5ae0b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "欢迎.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "欢迎 的出链列表"
+            }
+          },
+          {
+            "id": "eaf8de62a357200f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1b9c1a13c51b253d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a48c6bcfc9c76ab9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "欢迎.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "欢迎 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "github-sync:Sync with Remote": false
+    }
+  },
+  "active": "d8f6b14509eaafdb",
+  "lastOpenFiles": [
+    "未命名",
+    "智能体框架学习/DeepSeek harness/Agent Loop.md",
+    "智能体框架学习/Agent Sandbox/如何防止子进程往外跑.md",
+    "智能体框架学习/Agent Sandbox",
+    "智能体框架学习/DeepSeek harness/agent loop循环流程图.png",
+    "智能体框架学习/DeepSeek harness/SubAent 编排.md",
+    "智能体框架学习/DeepSeek harness",
+    "智能体框架学习",
+    "未命名.base",
+    "欢迎.md"
+  ]
+}
