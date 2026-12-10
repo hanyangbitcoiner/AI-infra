@@ -2,7 +2,11 @@
   "remoteURL": "https://github.com/hanyangbitcoiner/AI-infra.git",
   "gitLocation": "",
   "syncinterval": 10,
+<<<<<<< HEAD
   "isSyncOnLoad": true,
+=======
+  "isSyncOnLoad": false,
+>>>>>>> 6d3c58d8749d0ac097f8a30e07a1eded75ec68dd
   "checkStatusOnLoad": true,
   "noticeLevel": "ALL",
   "showSyncSuccessNotice": true
