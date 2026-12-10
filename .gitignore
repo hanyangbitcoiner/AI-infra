@@ -1,0 +1,13 @@
+# Obsidian workspace / cache (device-specific, not worth syncing)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/harper.json
+
+# Trash
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
