@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深入理解AI infra/初识AI infra.md",
+                "file": "深入理解AI infra/模型架构.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "初识AI infra"
+              "title": "模型架构"
             }
           }
         ],
@@ -204,9 +204,9 @@
   },
   "active": "4c9956a4ec40a0e5",
   "lastOpenFiles": [
+    "深入理解AI infra/初识AI infra.md",
     "深入理解AI infra/模型架构.md",
     "未命名.md",
-    "深入理解AI infra/初识AI infra.md",
     "智能体框架学习/Agent Sandbox/如何防止子进程往外跑.md",
     "深入理解AI infra",
     "AI infra学习笔记",
